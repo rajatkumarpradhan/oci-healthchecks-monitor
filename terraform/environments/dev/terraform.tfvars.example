@@ -1,0 +1,4 @@
+region           = "ap-mumbai-1"
+compartment_ocid = "ocid1.compartment.oc1..examplechangeme"
+alarm_email      = "you@example.com"
+targets          = ["https://example.com/health", "https://status.example.com/"]
