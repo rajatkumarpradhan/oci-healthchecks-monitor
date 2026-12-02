@@ -1,0 +1,9 @@
+[
+  {"_comment": "SIMULATED sample data, hand-written to demo the reporter. Not output from a live OCI service."},
+  {"target": "https://app.example.com/health", "vantage_point": "aws-iad", "ok": true, "latency_ms": 120},
+  {"target": "https://app.example.com/health", "vantage_point": "aws-lhr", "ok": true, "latency_ms": 180},
+  {"target": "https://app.example.com/health", "vantage_point": "gcp-asia-east1", "ok": true, "latency_ms": 240},
+  {"target": "https://api.example.com/status", "vantage_point": "aws-iad", "ok": true, "latency_ms": 150},
+  {"target": "https://api.example.com/status", "vantage_point": "aws-lhr", "ok": false, "latency_ms": 5000},
+  {"target": "https://api.example.com/status", "vantage_point": "gcp-asia-east1", "ok": true, "latency_ms": 260}
+]
